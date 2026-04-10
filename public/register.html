@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدرسة القمم (النجاح) - استمارة التسجيل</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <div class="top-nav" style="max-width: 800px; margin: 0 auto 1rem;">
+        <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-right"></i> العودة للرئيسية</a>
+    </div>
+    <div class="container">
+        <header class="form-header">
+            <div class="logo">
+                <img src="img/logo.svg" alt="مدرسة القمم - النجاح" class="form-logo-img">
+            </div>
+            <h2>إستمارة التسجيل</h2>
+            <p class="note">ملاحظة: تملأ هذه الوثيقة بعد الإطلاع على القانون الداخلي للمدرسة</p>
+        </header>
+
+        <form id="registrationForm">
+            <section class="form-section">
+                <h3 style="margin-bottom: 1rem; color: var(--primary-color);">اختر الفرع <span class="required">*</span></h3>
+                <div class="row">
+                    <div class="checkbox-group" style="flex: 1; justify-content: flex-start; gap: 10px; background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid var(--border-color);">
+                        <input type="radio" id="branch_birtouta" name="branch" value="بئر توتة" required>
+                        <label for="branch_birtouta" style="font-weight: 700; font-size: 1.1rem;">فرع بئر توتة</label>
+                    </div>
+                    <div class="checkbox-group" style="flex: 1; justify-content: flex-start; gap: 10px; background: #f8fafc; padding: 15px; border-radius: 8px; border: 1px solid var(--border-color);">
+                        <input type="radio" id="branch_khraicia" name="branch" value="خرايسية" required>
+                        <label for="branch_khraicia" style="font-weight: 700; font-size: 1.1rem;">فرع خرايسية</label>
+                    </div>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <div class="row">
+                    <div class="input-group">
+                        <label for="first_name">الإسم <span class="required">*</span></label>
+                        <input type="text" id="first_name" name="first_name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="last_name">اللقب <span class="required">*</span></label>
+                        <input type="text" id="last_name" name="last_name" required>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-group">
+                        <label for="dob">تاريخ الميلاد <span class="required">*</span></label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="pob">مكان الميلاد <span class="required">*</span></label>
+                        <input type="text" id="pob" name="pob" required placeholder="مكان الميلاد...">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-group full-width">
+                        <label for="address">العنوان <span class="required">*</span></label>
+                        <input type="text" id="address" name="address" required placeholder="أدخل عنوانك الخاص...">
+                    </div>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <div class="row">
+                    <div class="input-group">
+                        <label for="educational_level">المستوى الدراسي <span class="required">*</span></label>
+                        <select id="educational_level" name="educational_level" required>
+                            <option value="">-- اختر المستوى --</option>
+                            <optgroup label="التحضيري">
+                                <option value="تحضيري">قسم التحضيري</option>
+                            </optgroup>
+                            <optgroup label="الطور الابتدائي">
+                                <option value="الأولى ابتدائي">السنة الأولى ابتدائي</option>
+                                <option value="الثانية ابتدائي">السنة الثانية ابتدائي</option>
+                                <option value="الثالثة ابتدائي">السنة الثالثة ابتدائي</option>
+                                <option value="الرابعة ابتدائي">السنة الرابعة ابتدائي</option>
+                                <option value="الخامسة ابتدائي">السنة الخامسة ابتدائي</option>
+                            </optgroup>
+                            <optgroup label="الطور المتوسط">
+                                <option value="الأولى متوسط">السنة الأولى متوسط</option>
+                                <option value="الثانية متوسط">السنة الثانية متوسط</option>
+                                <option value="الثالثة متوسط">السنة الثالثة متوسط</option>
+                                <option value="الرابعة متوسط">السنة الرابعة متوسط</option>
+                            </optgroup>
+                            <optgroup label="الطور الثانوي">
+                                <option value="الأولى ثانوي">السنة الأولى ثانوي</option>
+                                <option value="الثانية ثانوي">السنة الثانية ثانوي</option>
+                                <option value="الثالثة ثانوي">السنة الثالثة ثانوي</option>
+                            </optgroup>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="stream">الشعبة <span class="required">*</span></label>
+                        <select id="stream" name="stream" required>
+                            <option value="">-- اختر الشعبة --</option>
+                            <option value="لا يوجد (ابتدائي/متوسط)">لا يوجد (ابتدائي/متوسط)</option>
+                            <option value="جذع مشترك علوم وتكنولوجيا">جذع مشترك علوم وتكنولوجيا</option>
+                            <option value="جذع مشترك آداب">جذع مشترك آداب</option>
+                            <option value="علوم تجريبية">علوم تجريبية</option>
+                            <option value="رياضيات">رياضيات</option>
+                            <option value="تقني رياضي">تقني رياضي</option>
+                            <option value="تسيير واقتصاد">تسيير واقتصاد</option>
+                            <option value="لغات أجنبية">لغات أجنبية</option>
+                            <option value="آداب وفلسفة">آداب وفلسفة</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-group">
+                        <label for="transfer_average">معدل الإنتقال</label>
+                        <input type="number" step="0.01" id="transfer_average" name="transfer_average">
+                    </div>
+                    <div class="input-group">
+                        <label for="previous_institution">المؤسسة التي تدرس بها</label>
+                        <input type="text" id="previous_institution" name="previous_institution">
+                    </div>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <div class="row">
+                    <div class="input-group">
+                        <label for="father_name">إسم الأب <span class="required">*</span></label>
+                        <input type="text" id="father_name" name="father_name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="father_profession">مهنته</label>
+                        <input type="text" id="father_profession" name="father_profession">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-group">
+                        <label for="siblings_studying">عدد الإخوة المتمدرسين</label>
+                        <input type="number" id="siblings_studying" name="siblings_studying">
+                    </div>
+                    <div class="input-group">
+                        <label for="mother_profession">مهنة الأم</label>
+                        <input type="text" id="mother_profession" name="mother_profession">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="input-group">
+                        <label for="personal_phone">رقم الهاتف الشخصي</label>
+                        <input type="tel" id="personal_phone" name="personal_phone">
+                    </div>
+                    <div class="input-group">
+                        <label for="guardian_phone">رقم هاتف الولي <span class="required">*</span></label>
+                        <input type="tel" id="guardian_phone" name="guardian_phone" required>
+                    </div>
+                </div>
+            </section>
+
+            <section class="form-section subjects-section">
+                <h3>المواد التي تريد دراستها:</h3>
+                <div class="subjects-grid">
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="math" name="subjects" value="الرياضيات">
+                        <label for="math">الرياضيات</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="physics" name="subjects" value="العلوم الفيزيائية">
+                        <label for="physics">العلوم الفيزيائية</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="sciences" name="subjects" value="علوم الطبيعة والحياة">
+                        <label for="sciences">علوم الطبيعة والحياة</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="arabic" name="subjects" value="اللغة العربية وآدابها">
+                        <label for="arabic">اللغة العربية وآدابها</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="french" name="subjects" value="اللغة الفرنسية">
+                        <label for="french">اللغة الفرنسية</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="english" name="subjects" value="اللغة الإنجليزية">
+                        <label for="english">اللغة الإنجليزية</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="spanish" name="subjects"
+                            value="اللغات الأجنبية (إسبانية/ألمانية/إيطالية)">
+                        <label for="spanish">اللغات (إسبانية/ألمانية...)</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="philo" name="subjects" value="الفلسفة">
+                        <label for="philo">الفلسفة</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="hist_geo" name="subjects" value="التاريخ والجغرافيا">
+                        <label for="hist_geo">التاريخ والجغرافيا</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="accounting" name="subjects" value="التسيير المحاسبي والمالي">
+                        <label for="accounting">التسيير المحاسبي (Gestion)</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="eco_law" name="subjects" value="الاقتصاد والمناجمنت / القانون">
+                        <label for="eco_law">الاقتصاد / القانون</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="engineering" name="subjects"
+                            value="هندسة (طرائق، ميكانيكية، مدنية، كهربائية)">
+                        <label for="engineering">هندسة (مدنية، طرائق...)</label>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="islamic" name="subjects" value="العلوم الإسلامية">
+                        <label for="islamic">العلوم الإسلامية</label>
+                    </div>
+                </div>
+            </section>
+
+            <section class="form-section rules-agreement">
+                <div class="checkbox-group full-agreement">
+                    <input type="checkbox" id="agreement" name="agreement" required>
+                    <label for="agreement">أوافق على القانون الداخلي للمدرسة، وأتعهد باحترامه (الإمضاء).</label>
+                </div>
+            </section>
+
+            <div class="submit-container">
+                <button type="submit" class="submit-btn">تأكيد التسجيل</button>
+            </div>
+        </form>
+
+        <footer class="contact-footer">
+            <h3 style="margin-bottom: 1rem; color: var(--primary-color);">تواصل معنا (للاستفسارات والتوجيه)</h3>
+            <div class="contact-info">
+                <p><i class="fa-solid fa-map-location-dot"></i> العنوان: <strong dir="rtl">حي 40 فيلا، بئر توتة، الجزائر العاصمة</strong></p>
+                <p><i class="fa-solid fa-phone-volume"></i> الهاتف: <strong dir="ltr">0559 90 99 93</strong></p>
+            </div>
+            <div class="social-links">
+                <a href="https://www.facebook.com/NDJHELKIMAM1" target="_blank" class="social-link fb">
+                    <i class="fa-brands fa-facebook"></i> Ndjh Elkimam
+                </a>
+                <a href="https://www.instagram.com/ndjhelkimam/" target="_blank" class="social-link ig">
+                    <i class="fa-brands fa-instagram"></i> ndjhelkimam
+                </a>
+            </div>
+        </footer>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

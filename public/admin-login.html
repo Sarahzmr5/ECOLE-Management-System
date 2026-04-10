@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل دخول الإدارة - مدرسة القمم</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <style>
+        .login-body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0b2e59 0%, #1e3a8a 100%);
+        }
+        .login-container {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+        }
+        .login-icon {
+            font-size: 4rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        .login-title {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 2rem;
+        }
+        .input-group {
+            margin-bottom: 1.5rem;
+            text-align: right;
+        }
+    </style>
+</head>
+<body class="login-body">
+    <a href="index.html" class="admin-back-btn" style="position: absolute; top: 30px; right: 30px; color: white; text-decoration: none; font-weight: bold; font-size: 1.1rem; opacity: 0.8; transition: 0.3s;"><i class="fa-solid fa-arrow-right"></i> العودة للرئيسية</a>
+    <div class="login-container">
+        <div class="login-logo" style="margin-bottom: 1.5rem;">
+            <img src="img/logo.svg" alt="مدرسة القمم - الإدارة" style="max-width: 160px; height: auto; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.1));">
+        </div>
+        <h2 class="login-title" style="color: var(--primary-color);">بوابة الإدارة</h2>
+        
+        <form id="adminLoginForm">
+            <div class="input-group full-width">
+                <label for="username"><i class="fa-solid fa-user"></i> اسم المستخدم</label>
+                <input type="text" id="username" name="username" required dir="ltr">
+            </div>
+            
+            <div class="input-group full-width">
+                <label for="password"><i class="fa-solid fa-lock"></i> كلمة المرور</label>
+                <input type="password" id="password" name="password" required dir="ltr">
+            </div>
+            
+            <button type="submit" class="submit-btn" style="width: 100%; margin-top: 1rem;">تسجيل الدخول</button>
+        </form>
+    </div>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

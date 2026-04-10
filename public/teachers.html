@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدرسة القمم - طاقم الأساتذة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .teachers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .teacher-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: var(--shadow-md);
+            border-top: 5px solid #8b5cf6;
+            transition: transform 0.3s;
+            position: relative;
+        }
+        .teacher-card:hover {
+            transform: translateY(-5px);
+        }
+        .teacher-name {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+        }
+        .teacher-subject {
+            display: inline-block;
+            background: #f1f5f9;
+            color: #475569;
+            padding: 0.2rem 1rem;
+            border-radius: 20px;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .teacher-sessions {
+            background: #fefce8;
+            border-right: 4px solid #facc15;
+            padding: 1rem;
+            border-radius: 5px;
+            margin-top: 1rem;
+            white-space: pre-line;
+            font-size: 0.95rem;
+            color: #854d0e;
+        }
+        .branch-badge {
+            font-size: 0.8rem;
+            background: var(--secondary-color);
+            color: white;
+            padding: 2px 10px;
+            border-radius: 10px;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+        }
+        .filter-container {
+            margin-bottom: 2rem;
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            background: white;
+            border: 2px solid var(--border-color);
+            padding: 0.5rem 1.5rem;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: 700;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+        .filter-btn.active {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+    </style>
+</head>
+<body class="page-body">
+    <div class="top-nav" style="max-width: 1000px; margin: 0 auto 1.5rem; display: flex; justify-content: space-between; align-items: center;">
+        <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-right"></i> العودة للرئيسية</a>
+        <div class="form-logo">
+            <img src="img/logo.svg" alt="Logo" style="height: 40px;">
+        </div>
+    </div>
+
+    <div class="rules-container" style="max-width: 1000px;">
+        <header class="doc-header">
+            <h2 class="elegant-title">طاقم الأساتذة</h2>
+            <div class="title-underline"></div>
+            <p class="intro-text">تعرف على نخبة الأساتذة المتميزين في مدرسة القمم وجدول حصصهم</p>
+        </header>
+
+        <div class="filter-container">
+            <button class="filter-btn active" data-branch="all">الكل</button>
+            <button class="filter-btn" data-branch="بئر توتة">فرع بئر توتة</button>
+            <button class="filter-btn" data-branch="خرايسية">فرع خرايسية</button>
+        </div>
+
+        <div id="teachersList" class="teachers-grid">
+            <div style="text-align: center; grid-column: 1/-1;">جاري تحميل قائمة الأساتذة...</div>
+        </div>
+    </div>
+
+    <script src="js/teachers.js"></script>
+</body>
+</html>

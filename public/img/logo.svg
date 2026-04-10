@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 460" width="100%" height="100%">
+    <!-- Left Small Person (Cyan) -->
+    <circle cx="180" cy="130" r="22" fill="#00cafc"/>
+    <path d="M 100 190 Q 170 160 250 110 C 230 170 200 210 180 260 L 150 200 Q 130 190 90 200 Z" fill="#00cafc"/>
+    
+    <!-- Right Big Person (Dark Blue) -->
+    <circle cx="340" cy="50" r="32" fill="#0b227c"/>
+    <path d="M 230 90 Q 330 70 440 0 C 400 90 370 170 330 260 L 280 160 Q 240 120 190 100 Z" fill="#0b227c"/>
+
+    <!-- Book Bottom Layer (Red/Orange) -->
+    <path d="M 250 290 Q 120 260 10 320 L 90 380 Q 170 340 250 390 Q 330 340 410 380 L 490 320 Q 380 260 250 290 Z" fill="#ce310c"/>
+    
+    <!-- Book Top layers (Greens) -->
+    <path d="M 250 270 Q 140 230 30 280 L 90 320 Q 170 280 250 330 Q 330 280 410 320 L 470 280 Q 360 230 250 270 Z" fill="#1eb828"/>
+    <path d="M 250 245 Q 160 210 50 250 L 90 280 Q 170 250 250 300 Q 330 250 410 280 L 450 250 Q 340 210 250 245 Z" fill="#5ad834"/>
+
+    <!-- Text -->
+    <text x="250" y="420" font-family="'Cairo', sans-serif" font-weight="800" font-size="52" fill="#0b227c" text-anchor="middle">مدرسة القمم</text>
+    <text x="250" y="450" font-family="'Cairo', sans-serif" font-weight="700" font-size="30" fill="#ce310c" text-anchor="middle">النــجـــــاح</text>
+</svg>
